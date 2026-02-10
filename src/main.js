@@ -1,4 +1,9 @@
 import { createApp } from 'vue'
 import App from './App.vue'
+import router from './router'   // <-- WICHTIG
 
-createApp(App).mount('#app')
+import 'bootstrap-css'
+
+createApp(App)
+  .use(router)                 // <-- WICHTIG
+  .mount('#app')
